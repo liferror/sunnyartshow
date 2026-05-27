@@ -1,0 +1,301 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000010000000000000001 /* SunnyArtShowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000001 /* SunnyArtShowApp.swift */; };
+		A00000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000002 /* ContentView.swift */; };
+		A00000010000000000000003 /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000003 /* Artwork.swift */; };
+		A00000010000000000000004 /* GalleryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000004 /* GalleryStore.swift */; };
+		A00000010000000000000005 /* ArtworkImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000005 /* ArtworkImageView.swift */; };
+		A00000010000000000000006 /* ArtworkShelfCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000006 /* ArtworkShelfCard.swift */; };
+		A00000010000000000000007 /* ArtworkDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000007 /* ArtworkDetailView.swift */; };
+		A00000010000000000000008 /* ArtworkEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000008 /* ArtworkEditorView.swift */; };
+		A00000010000000000000009 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000020000000000000009 /* CameraPicker.swift */; };
+		A0000001000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0000002000000000000000A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000020000000000000000 /* SunnyArtShow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunnyArtShow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000020000000000000001 /* SunnyArtShowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunnyArtShowApp.swift; sourceTree = "<group>"; };
+		A00000020000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00000020000000000000003 /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		A00000020000000000000004 /* GalleryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryStore.swift; sourceTree = "<group>"; };
+		A00000020000000000000005 /* ArtworkImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkImageView.swift; sourceTree = "<group>"; };
+		A00000020000000000000006 /* ArtworkShelfCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkShelfCard.swift; sourceTree = "<group>"; };
+		A00000020000000000000007 /* ArtworkDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkDetailView.swift; sourceTree = "<group>"; };
+		A00000020000000000000008 /* ArtworkEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkEditorView.swift; sourceTree = "<group>"; };
+		A00000020000000000000009 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		A0000002000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A0000002000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000030000000000000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000040000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				A00000040000000000000001 /* SunnyArtShow */,
+				A00000040000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000040000000000000001 /* SunnyArtShow */ = {
+			isa = PBXGroup;
+			children = (
+				A00000020000000000000001 /* SunnyArtShowApp.swift */,
+				A00000020000000000000002 /* ContentView.swift */,
+				A00000040000000000000003 /* Models */,
+				A00000040000000000000004 /* Views */,
+				A00000040000000000000005 /* Importing */,
+				A0000002000000000000000A /* Assets.xcassets */,
+				A0000002000000000000000C /* Info.plist */,
+			);
+			path = SunnyArtShow;
+			sourceTree = "<group>";
+		};
+		A00000040000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000020000000000000000 /* SunnyArtShow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000040000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000020000000000000003 /* Artwork.swift */,
+				A00000020000000000000004 /* GalleryStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000040000000000000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00000020000000000000005 /* ArtworkImageView.swift */,
+				A00000020000000000000006 /* ArtworkShelfCard.swift */,
+				A00000020000000000000007 /* ArtworkDetailView.swift */,
+				A00000020000000000000008 /* ArtworkEditorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00000040000000000000005 /* Importing */ = {
+			isa = PBXGroup;
+			children = (
+				A00000020000000000000009 /* CameraPicker.swift */,
+			);
+			path = Importing;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000050000000000000000 /* SunnyArtShow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000060000000000000000 /* Build configuration list for PBXNativeTarget "SunnyArtShow" */;
+			buildPhases = (
+				A00000070000000000000000 /* Sources */,
+				A00000030000000000000000 /* Frameworks */,
+				A00000080000000000000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunnyArtShow;
+			productName = SunnyArtShow;
+			productReference = A00000020000000000000000 /* SunnyArtShow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000090000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A00000050000000000000000 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = A00000060000000000000001 /* Build configuration list for PBXProject "SunnyArtShow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A00000040000000000000000;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A00000040000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000050000000000000000 /* SunnyArtShow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000080000000000000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000001000000000000000A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000070000000000000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000010000000000000002 /* ContentView.swift in Sources */,
+				A00000010000000000000003 /* Artwork.swift in Sources */,
+				A00000010000000000000004 /* GalleryStore.swift in Sources */,
+				A00000010000000000000005 /* ArtworkImageView.swift in Sources */,
+				A00000010000000000000006 /* ArtworkShelfCard.swift in Sources */,
+				A00000010000000000000007 /* ArtworkDetailView.swift in Sources */,
+				A00000010000000000000008 /* ArtworkEditorView.swift in Sources */,
+				A00000010000000000000009 /* CameraPicker.swift in Sources */,
+				A00000010000000000000001 /* SunnyArtShowApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A000000A0000000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2XH9NVPJA2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SunnyArtShow/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simon.sunnyartshow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A000000A0000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2XH9NVPJA2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SunnyArtShow/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simon.sunnyartshow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A000000A0000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = "";
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		A000000A0000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = "";
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000060000000000000000 /* Build configuration list for PBXNativeTarget "SunnyArtShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A000000A0000000000000000 /* Debug */,
+				A000000A0000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000060000000000000001 /* Build configuration list for PBXProject "SunnyArtShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A000000A0000000000000002 /* Debug */,
+				A000000A0000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000090000000000000000 /* Project object */;
+}
